@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session cost meter",
+    "description": "Adds small readings under the composer for this session's estimated DeepSeek cost and this session's cost today. A tiny colourless liquid-glass card above the sidebar account shows today's total across all sessions; a tiny yellow/blue dot on its left shows DeepSeek peak/off-peak pricing. Hides the original token-total and cache-hit reading while enabled. Estimated from official list prices; not a bill."
+  }
+}

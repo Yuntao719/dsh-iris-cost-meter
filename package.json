@@ -1,0 +1,53 @@
+{
+  "name": "dsh-iris-cost-meter",
+  "version": "1.4.1",
+  "private": true,
+  "description": "在输入框下方显示本会话累计花费、本会话今日花费；在侧栏头像上方用无色液体玻璃迷你卡片显示「今日消耗白饭」（今日全部会话花费），左侧小圆灯以黄/蓝色指示 DeepSeek 高峰/空闲时段。",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Yuntao719/dsh-iris-cost-meter.git"
+  },
+  "homepage": "https://github.com/Yuntao719/dsh-iris-cost-meter",
+  "bugs": {
+    "url": "https://github.com/Yuntao719/dsh-iris-cost-meter/issues"
+  },
+  "type": "module",
+  "scripts": {
+    "test": "node test/cost-model.test.mjs && node test/client-rules.test.mjs"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cost.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "THIRD_PARTY_NOTICES.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-chat"
+      ]
+    }
+  }
+}
