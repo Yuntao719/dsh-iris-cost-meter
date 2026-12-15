@@ -69,7 +69,7 @@ node test/cost-model.test.mjs
 node test/client-rules.test.mjs
 ```
 
-`cost-model.test.mjs` 测投影 fold/重试去重/fork 前缀/跨日/未知模型；`client-rules.test.mjs` 测客户端与 Host 的峰谷与切日边界一致。本机 `pnpm test` 等价于依次跑两个文件。
+`cost-model.test.mjs` 测投影 fold/重试去重/fork 前缀/跨日/未知模型；`client-rules.test.mjs` 测客户端与 Host 的峰谷与切日边界一致。`pnpm test` / `npm test` 会依次跑这两个文件。
 
 ## 文件
 
